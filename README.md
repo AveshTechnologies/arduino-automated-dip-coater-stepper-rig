@@ -29,10 +29,10 @@ Research-grade desktop **sol-gel & thin-film dip coater** starter firmware built
 
 ## About Avesh Technologies
 
-Engineered and bench-tested at **Avesh Technologies** (Mohali / Chandigarh, India) — maker workshop & R&D electronics lab crafting optical 3D shadow projection lamps, custom 3D printed functional enclosures & decor, and 173+ ESP32, Arduino, ESP8266 & Raspberry Pi IoT project kits.
+Engineered and bench-tested at **Avesh Technologies** (Mohali / Chandigarh, India) — maker workshop & R&D electronics lab crafting optical 3D shadow projection lamps, custom 3D printed functional enclosures & decor, and 172 ESP32, Arduino, ESP8266 & Raspberry Pi IoT project kits.
 
 - **Official Store:** https://aveshtech.in
-- **173+ IoT & AIoT Projects Hub:** https://aveshtech.in/projects/
+- **172 IoT & AIoT Projects Hub:** https://aveshtech.in/projects/
 - **Custom 3D Printing Quote Engine:** https://aveshtech.in/custom-3d-printing
 - **YouTube Bench Tests & Lamp Demos:** https://www.youtube.com/@AveshTechnologies
 - **LinkedIn:** https://www.linkedin.com/company/aveshtech-in/
